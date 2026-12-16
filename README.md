@@ -12,7 +12,7 @@ https://raw.githubusercontent.com/daymissed/tv/main/tv.m3u
 
 https://gh-proxy.com/https://raw.githubusercontent.com/daymissed/tv/main/tv.m3u
 
-#酷9播放地址:
+# 酷9播放地址:
 https://gh-proxy.com/https://github.com/daymissed/tv/blob/main/iptv-202851.txt
 https://ghproxy.net/https://raw.githubusercontent.com/daymissed/tv/main/iptv-202851.txt
 
