@@ -12,6 +12,10 @@ https://raw.githubusercontent.com/daymissed/tv/main/tv.m3u
 
 https://gh-proxy.com/https://raw.githubusercontent.com/daymissed/tv/main/tv.m3u
 
+#酷9播放地址:
+https://gh-proxy.com/https://github.com/daymissed/tv/blob/main/iptv-202851.txt
+https://ghproxy.net/https://raw.githubusercontent.com/daymissed/tv/main/iptv-202851.txt
+
 ## 更新日志
 #  2026-06-08
 上周在南昌一家酒店入住发现是使用移动电视，发现有CHC三个频道，本来想抓包没有发现盒子就在网上找，还真找到江西移动也有CHC三个频道今天就加上来.同时同步更南昌本地三个频道与凤凰香港频道
