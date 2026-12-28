@@ -12,7 +12,9 @@ https://ghproxy.net/https://raw.githubusercontent.com/daymissed/tv/main/tv.m3u
 
 https://gh-proxy.com/https://raw.githubusercontent.com/daymissed/tv/main/tv.m3u
 
-设置 → EPG订阅地址： http://epg.51zmt.top:8000/e.xml    就有节目单了!
+设置 → EPG订阅地址： 
+http://epg.51zmt.top:8000/e.xml    就有节目单了!
+
 https://ghproxy.net/https://raw.githubusercontent.com/daymissed/tv/main/iptv-epg.m3u
 
 https://gh-proxy.com/https://raw.githubusercontent.com/daymissed/tv/main/iptv-epg.m3u
